@@ -4,9 +4,13 @@
  * Edit harga, nama paket, nomor WhatsApp admin, dan daftar fitur di file ini.
  */
 window.CATALOG_CONFIG = {
-  studioName: "Santi Digital",
-  studioTagline: "Undangan Digital Pawiwahan Adat Bali",
-  whatsappNumber: "6281234567890", // Format internasional tanpa + (contoh: 62812...)
+  studioName: "Lumora",
+  studioTagline: "Undangan Digital Pawiwahan Bali",
+  whatsappNumber: "6281808943679",
+  whatsappDisplay: "0818-0894-3679",
+  instagramHandle: "@lumorafolio",
+  instagramUrl: "https://instagram.com/lumorafolio",
+  websiteUrl: "https://lumora-theta-kohl.vercel.app/",
 
   themes: [
     {
