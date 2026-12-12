@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pawiwahan — Raka &amp; Savitri</title>
+  <meta name="description" content="Undangan Digital Upacara Manusa Yadnya Pawiwahan (Pernikahan) Adat Bali — Raka &amp; Savitri." />
+  <meta name="theme-color" content="#F8F3EB" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+  <!-- LIVE PREVIEW SWITCHER BAR (Shown when opened from catalog ?preview=1) -->
+  <div class="preview-bar" id="previewBar" hidden>
+    <a href="index.html" class="preview-back" aria-label="Kembali ke katalog">
+      &larr; <span>Katalog</span>
+    </a>
+    <div class="preview-pills" id="previewPills" role="navigation" aria-label="Pilih tipe tema"></div>
+    <a href="index.html" class="preview-order-btn" id="previewOrderBtn">Pesan Tema Ini</a>
+  </div>
+  <!-- SVG Symbol Definitions (Authentic Balinese Ukiran: Patra Punggel, Kori Agung Crest, Padma Asta Dala & Pepalihan Band) -->
+  <svg aria-hidden="true" class="svg-defs">
+    <defs>
+      <!-- 1. Padma Asta Dala (8-Petal Sacred Balinese Lotus + Kamboja Core) -->
+      <g id="icon-kamboja">
+        <!-- Outer 8 carved lotus petals -->
+        <g fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round">
+          <path d="M40 6 C44 15 45 23 40 31 C35 23 36 15 40 6 Z" />
+          <path d="M40 74 C44 65 45 57 40 49 C35 57 36 65 40 74 Z" />
+          <path d="M6 40 C15 36 23 35 31 40 C23 45 15 44 6 40 Z" />
+          <path d="M74 40 C65 36 57 35 49 40 C57 45 65 44 74 40 Z" />
+          <path d="M16 16 C25 20 31 25 34 34 C25 31 20 25 16 16 Z" />
+          <path d="M64 16 C55 20 49 25 46 34 C55 31 60 25 64 16 Z" />
+          <path d="M16 64 C25 60 31 55 34 46 C25 49 20 55 16 64 Z" />
+          <path d="M64 64 C55 60 49 55 46 46 C55 49 60 55 64 64 Z" />
+        </g>
+        <!-- Inner ring & pearl dots -->
+        <circle cx="40" cy="40" r="10.5" fill="none" stroke="currentColor" stroke-width="1.1" />
+        <circle cx="40" cy="40" r="6" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1" />
+        <circle cx="40" cy="40" r="2.4" fill="currentColor" />
+        <circle cx="40" cy="26" r="1.2" fill="currentColor" />
+        <circle cx="40" cy="54" r="1.2" fill="currentColor" />
+        <circle cx="26" cy="40" r="1.2" fill="currentColor" />
+        <circle cx="54" cy="40" r="1.2" fill="currentColor" />
+      </g>
+
+      <!-- 2. Ukiran Patra Punggel Corner Carving (140x140) -->
+      <g id="ornament-corner">
+        <!-- Outer architectural frame lines -->
+        <path d="M4 134 V22 C4 12 12 4 22 4 H134" fill="none" stroke="currentColor" stroke-width="1.35" stroke-opacity="0.72" />
+        <path d="M11 116 V26 C11 17.5 17.5 11 26 11 H116" fill="none" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.45" />
+        <!-- Corner Kori diamond & lotus node -->
+        <path d="M14 14 L26 10 L30 22 L18 26 Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.1" />
+        <circle cx="21" cy="21" r="2.6" fill="currentColor" />
+        <!-- Primary Patra Punggel scrolling tendrils (horizontal wing) -->
+        <path d="M30 16 C42 12 52 15 58 24 C63 31 58 40 50 39 C44 38 42 32 46 28 C49 25 54 27 53 31"
+              fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" />
+        <path d="M56 17 C68 12 80 14 88 22 C93 27 90 34 84 33 C79 32 78 27 81 24"
+              fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" />
+        <path d="M88 15 C98 11 108 13 115 19 C119 22 117 27 112 26"
+              fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+        <!-- Carved Balinese leaf fronds along top -->
+        <path d="M36 22 C41 28 48 30 55 28 C48 24 42 22 36 22 Z" fill="currentColor" fill-opacity="0.24" stroke="currentColor" stroke-width="0.9" />
+        <path d="M66 20 C71 25 77 27 83 25 C77 21 71 19 66 20 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="0.85" />
+        <path d="M96 17 C100 21 105 22 110 20 C105 18 100 17 96 17 Z" fill="currentColor" fill-opacity="0.18" />
+        <!-- Primary Patra Punggel scrolling tendrils (vertical wing) -->
+        <path d="M16 30 C12 42 15 52 24 58 C31 63 40 58 39 50 C38 44 32 42 28 46 C25 49 27 54 31 53"
+              fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" />
+        <path d="M17 56 C12 68 14 80 22 88 C27 93 34 90 33 84 C32 79 27 78 24 81"
+              fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" />
+        <path d="M15 88 C11 98 13 108 19 115 C22 119 27 117 26 112"
+              fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+        <!-- Carved Balinese leaf fronds along left -->
+        <path d="M22 36 C28 41 30 48 28 55 C24 48 22 42 22 36 Z" fill="currentColor" fill-opacity="0.24" stroke="currentColor" stroke-width="0.9" />
+        <path d="M20 66 C25 71 27 77 25 83 C21 77 19 71 20 66 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="0.85" />
+        <path d="M17 96 C21 100 22 105 20 110 C18 105 17 100 17 96 Z" fill="currentColor" fill-opacity="0.18" />
+        <!-- Diagonal inner spiral flourish -->
+        <path d="M28 28 C38 30 46 38 48 48 C41 46 34 40 28 28 Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="0.9" />
+        <circle cx="38" cy="38" r="1.8" fill="currentColor" fill-opacity="0.7" />
+        <circle cx="66" cy="14" r="1.4" fill="currentColor" fill-opacity="0.6" />
+        <circle cx="14" cy="66" r="1.4" fill="currentColor" fill-opacity="0.6" />
+      </g>
+
+      <!-- 3. Kori Agung & Patra Crown Crest (280x74) -->
+      <g id="ukiran-kori-crest">
+        <!-- Stepped Candi Bentar / Kori Agung central spire -->
+        <path d="M140 4 L145 14 L152 17 L148 24 L158 29 L154 37 L166 43 L140 52 L114 43 L126 37 L122 29 L132 24 L128 17 L135 14 Z"
+              fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
+        <!-- Inner sacred Padma diamond -->
+        <path d="M140 16 L147 30 L140 43 L133 30 Z" fill="currentColor" fill-opacity="0.24" stroke="currentColor" stroke-width="1" />
+        <circle cx="140" cy="30" r="2.6" fill="currentColor" />
+        <!-- Symmetrical Left Patra Punggel Wing -->
+        <path d="M116 42 C102 30 84 26 70 36 C60 43 62 56 72 56 C80 56 83 48 77 44 C73 41 68 45 71 49"
+              fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+        <path d="M76 34 C62 24 44 26 32 38 C26 44 28 52 35 51 C40 50 41 44 37 42"
+              fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M34 40 C22 36 12 40 4 46" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+        <path d="M110 47 C96 48 86 55 80 62 C91 61 102 56 110 47 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="0.9" />
+        <path d="M60 44 C50 45 43 51 39 57 C48 56 55 51 60 44 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="0.85" />
+        <!-- Symmetrical Right Patra Punggel Wing -->
+        <path d="M164 42 C178 30 196 26 210 36 C220 43 218 56 208 56 C200 56 197 48 203 44 C207 41 212 45 209 49"
+              fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+        <path d="M204 34 C218 24 236 26 248 38 C254 44 252 52 245 51 C240 50 239 44 243 42"
+              fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M246 40 C258 36 268 40 276 46" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+        <path d="M170 47 C184 48 194 55 200 62 C189 61 178 56 170 47 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="0.9" />
+        <path d="M220 44 C230 45 237 51 241 57 C232 56 225 51 220 44 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="0.85" />
+        <!-- Base hairline & beads -->
+        <line x1="22" y1="66" x2="118" y2="66" stroke="currentColor" stroke-width="0.85" stroke-opacity="0.45" />
+        <line x1="162" y1="66" x2="258" y2="66" stroke="currentColor" stroke-width="0.85" stroke-opacity="0.45" />
+        <path d="M126 66 L140 58 L154 66 L140 72 Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="0.95" />
+        <circle cx="140" cy="65" r="1.8" fill="currentColor" />
+      </g>
+
+      <!-- 4. Balinese Ukiran Divider (220x32) -->
+      <g id="ornament-divider">
+        <line x1="0" y1="16" x2="62" y2="16" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.45" />
+        <path d="M62 16 C70 9 80 9 86 16 C80 23 70 23 62 16 Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1" />
+        <path d="M74 16 C79 11 85 11 91 16" fill="none" stroke="currentColor" stroke-width="1" />
+        <path d="M94 16 L110 5 L126 16 L110 27 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.15" />
+        <path d="M102 16 L110 10 L118 16 L110 22 Z" fill="none" stroke="currentColor" stroke-width="0.9" />
+        <circle cx="110" cy="16" r="2.2" fill="currentColor" />
+        <path d="M158 16 C150 9 140 9 134 16 C140 23 150 23 158 16 Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1" />
+        <path d="M146 16 C141 11 135 11 129 16" fill="none" stroke="currentColor" stroke-width="1" />
+        <line x1="158" y1="16" x2="220" y2="16" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.45" />
+      </g>
+
+      <!-- 5. Mini Arch Crown for Groom & Bride Portraits (120x34) -->
+      <g id="ukiran-arch-crown">
+        <path d="M60 2 L65 11 L74 15 L60 24 L46 15 L55 11 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.1" />
+        <circle cx="60" cy="14" r="2" fill="currentColor" />
+        <path d="M48 18 C36 14 24 18 16 27 C24 27 33 24 44 23" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M72 18 C84 14 96 18 104 27 C96 27 87 24 76 23" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+        <circle cx="32" cy="18" r="1.4" fill="currentColor" />
+        <circle cx="88" cy="18" r="1.4" fill="currentColor" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- SPLIT-SCREEN SHELL -->
+  <div class="app-shell">
+    <!-- LEFT FIXED PANEL (Desktop Showcase >= 1024px) -->
+    <aside class="desktop-showcase" aria-label="Tampilan Utama Mempelai">
+      <div class="showcase-media">
+        <img id="leftPanelImg" src="" alt="Foto Prewedding Mempelai" />
+      </div>
+      <div class="showcase-vignette"></div>
+      <div class="showcase-frame" aria-hidden="true">
+        <svg class="showcase-corner tl" viewBox="0 0 140 140"><use href="#ornament-corner" /></svg>
+        <svg class="showcase-corner tr" viewBox="0 0 140 140"><use href="#ornament-corner" /></svg>
+        <svg class="showcase-corner bl" viewBox="0 0 140 140"><use href="#ornament-corner" /></svg>
+        <svg class="showcase-corner br" viewBox="0 0 140 140"><use href="#ornament-corner" /></svg>
+      </div>
+
+      <div class="showcase-content">
+        <span class="showcase-kicker">PAWIWAHAN · BALI</span>
+        <p class="showcase-date" id="leftDate"></p>
+        <h1 class="showcase-title" id="leftCoupleTitle"></h1>
+        <div class="showcase-quote-wrap">
+          <span class="showcase-accent-line" aria-hidden="true"></span>
+          <p class="showcase-quote" id="leftQuote"></p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT SCROLLABLE INVITATION COLUMN -->
+    <main class="invitation-column" id="invitationColumn">
+      <!-- OPENING COVER OVERLAY -->
+      <section class="cover-screen" id="coverScreen" aria-label="Sampul Undangan">
+        <canvas class="petals-canvas" id="petalsCanvas" aria-hidden="true"></canvas>
+
+        <!-- Corner Patra Punggel Ukiran -->
+        <svg class="corner-ornament top-left" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+        <svg class="corner-ornament top-right" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+        <svg class="corner-ornament bottom-left" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+        <svg class="corner-ornament bottom-right" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+
+        <div class="cover-inner">
+          <div class="cover-header">
+            <svg class="kori-crest" viewBox="0 0 280 74" aria-hidden="true"><use href="#ukiran-kori-crest" /></svg>
+            <span class="cover-subtitle">UNDANGAN PAWIWAHAN</span>
+          </div>
+
+          <div class="cover-arch-frame">
+            <img id="coverPreviewImg" src="" alt="Mempelai" />
+            <div class="cover-arch-ring" aria-hidden="true"></div>
+          </div>
+
+          <div class="cover-names-block">
+            <p class="cover-the-wedding">The Wedding of</p>
+            <h2 class="cover-couple-names" id="coverCoupleNames"></h2>
+            <p class="cover-date" id="coverDate"></p>
+          </div>
+
+          <div class="cover-guest-card">
+            <span class="guest-label">Kepada Yth. Bapak/Ibu/Saudara/i</span>
+            <p class="guest-name" id="guestName">Tamu Undangan</p>
+            <span class="guest-place">di Tempat</span>
+          </div>
+
+          <button type="button" class="btn-open-invitation" id="btnOpenInvitation">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>Buka Undangan</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- MAIN INVITATION FLOW -->
+      <div class="invitation-content" id="invitationContent">
+        <!-- 1. HERO SLIDESHOW -->
+        <section class="section-hero" id="sec-hero">
+          <div class="hero-slides" id="heroSlides" aria-hidden="true"></div>
+          <div class="hero-overlay"></div>
+
+          <div class="hero-body">
+            <span class="hero-kicker">THE PAWIWAHAN OF</span>
+            <h2 class="hero-names" id="heroNames"></h2>
+            <div class="hero-meta">
+              <span class="hero-meta-line"></span>
+              <span id="heroDate"></span>
+              <span class="hero-meta-line"></span>
+            </div>
+            <a href="#sec-verse" class="scroll-cue" aria-label="Gulir ke bawah">
+              <span>Gulir</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 5v14M5 12l7 7 7-7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Curved Arch Transition -->
+          <svg class="wave-bottom" viewBox="0 0 480 48" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,48 L0,22 Q240,-14 480,22 L480,48 Z" fill="var(--bg-alabaster)" />
+          </svg>
+        </section>
+
+        <!-- 2. SACRED VEDIC VERSE -->
+        <section class="section-verse" id="sec-verse">
+          <svg class="padma-watermark" viewBox="0 0 80 80" aria-hidden="true"><use href="#icon-kamboja" /></svg>
+          <div class="container reveal">
+            <svg class="kamboja-mark gold" viewBox="0 0 80 80" aria-hidden="true"><use href="#icon-kamboja" /></svg>
+            <blockquote class="verse-sanskrit" id="verseSanskrit"></blockquote>
+            <p class="verse-translation" id="verseTranslation"></p>
+            <svg class="ornament-line" viewBox="0 0 220 32" aria-hidden="true"><use href="#ornament-divider" /></svg>
+            <cite class="verse-source" id="verseSource"></cite>
+          </div>
+        </section>
+
+        <!-- 3. OM SWASTYASTU & COUPLE PROFILES -->
+        <section class="section-couple" id="sec-couple">
+          <svg class="wave-top" viewBox="0 0 480 44" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,0 L480,0 L480,18 Q240,52 0,18 Z" fill="var(--bg-alabaster)" />
+          </svg>
+          <svg class="section-ukiran-corner tl" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+          <svg class="section-ukiran-corner tr" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+          <svg class="section-ukiran-corner bl" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+          <svg class="section-ukiran-corner br" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+
+          <div class="container">
+            <header class="couple-header reveal">
+              <svg class="kori-crest light" viewBox="0 0 280 74" aria-hidden="true"><use href="#ukiran-kori-crest" /></svg>
+              <p class="aksara-bali" aria-hidden="true">ᬒᬁ ᬲ᭄ᬯᬲ᭄ᬢ᭄ᬬᬲ᭄ᬢᬸ</p>
+              <h2 class="om-swastyastu">Om Swastyastu</h2>
+              <p class="couple-intro">
+                Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa / Tuhan Yang Maha Esa,
+                kami bermaksud mengundang Bapak/Ibu/Saudara/i pada Upacara Manusa Yadnya
+                Pawiwahan (Pernikahan) putra-putri kami:
+              </p>
+            </header>
+
+            <!-- Groom Card -->
+            <article class="profile-card reveal">
+              <div class="arch-portrait-wrap">
+                <svg class="arch-crown" viewBox="0 0 120 34" aria-hidden="true"><use href="#ukiran-arch-crown" /></svg>
+                <div class="arch-portrait tilt-left">
+                  <img id="groomPhoto" src="" alt="Foto Mempelai Pria" loading="lazy" />
+                </div>
+              </div>
+              <div class="profile-info">
+                <span class="profile-script" id="groomNickname"></span>
+                <h3 class="profile-fullname" id="groomFullName"></h3>
+                <p class="profile-order" id="groomOrder"></p>
+                <p class="profile-parents" id="groomParents"></p>
+                <p class="profile-origin" id="groomOrigin"></p>
+                <a id="groomIg" href="#" target="_blank" rel="noopener noreferrer" class="ig-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                  </svg>
+                  <span id="groomIgHandle"></span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Ampersand Divider -->
+            <div class="couple-ampersand reveal" aria-hidden="true">
+              <span></span>
+              <em>&amp;</em>
+              <span></span>
+            </div>
+
+            <!-- Bride Card -->
+            <article class="profile-card reveal">
+              <div class="arch-portrait-wrap">
+                <svg class="arch-crown" viewBox="0 0 120 34" aria-hidden="true"><use href="#ukiran-arch-crown" /></svg>
+                <div class="arch-portrait tilt-right">
+                  <img id="bridePhoto" src="" alt="Foto Mempelai Wanita" loading="lazy" />
+                </div>
+              </div>
+              <div class="profile-info">
+                <span class="profile-script" id="brideNickname"></span>
+                <h3 class="profile-fullname" id="brideFullName"></h3>
+                <p class="profile-order" id="brideOrder"></p>
+                <p class="profile-parents" id="brideParents"></p>
+                <p class="profile-origin" id="brideOrigin"></p>
+                <a id="brideIg" href="#" target="_blank" rel="noopener noreferrer" class="ig-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                  </svg>
+                  <span id="brideIgHandle"></span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 4. RANGKAIAN ACARA & MAPS -->
+        <section class="section-events" id="sec-events">
+          <div class="events-backdrop" id="eventsBackdrop" aria-hidden="true"></div>
+          <div class="events-scrim" aria-hidden="true"></div>
+
+          <div class="container events-inner">
+            <header class="section-head light reveal">
+              <svg class="kori-crest light small" viewBox="0 0 280 74" aria-hidden="true"><use href="#ukiran-kori-crest" /></svg>
+              <span class="section-kicker">RANGKAIAN ACARA</span>
+              <h2 class="section-title">Waktu &amp; Tempat</h2>
+              <p class="section-desc">
+                Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i
+                berkenan hadir untuk memberikan doa restu.
+              </p>
+            </header>
+
+            <div class="events-list" id="eventsList"></div>
+
+            <div class="events-blessing reveal">
+              <p>Atas kehadiran serta doa restu Bapak/Ibu/Saudara/i, kami menghaturkan terima kasih.</p>
+              <p class="om-shanti">Om Shanti, Shanti, Shanti Om</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4B. KISAH CINTA / LOVE STORY (Tipe 4 — Agung Maharaja) -->
+        <section class="section-story" id="sec-story" hidden>
+          <div class="container">
+            <header class="section-head reveal">
+              <svg class="kori-crest small" viewBox="0 0 280 74" aria-hidden="true"><use href="#ukiran-kori-crest" /></svg>
+              <span class="section-kicker">PERJALANAN KAMI</span>
+              <h2 class="section-title">Kisah Cinta</h2>
+            </header>
+            <div class="story-timeline" id="storyTimeline"></div>
+          </div>
+        </section>
+
+        <!-- 4C. LIVE STREAMING & DRESS CODE (Tipe 4 — Agung Maharaja) -->
+        <section class="section-stream" id="sec-stream" hidden>
+          <div class="container">
+            <div class="stream-card reveal">
+              <span class="section-kicker">SIARAN LANGSUNG</span>
+              <h2 class="section-title" id="streamPlatform">Live Streaming</h2>
+              <p class="stream-time" id="streamTime"></p>
+              <p class="section-desc" id="streamNote"></p>
+              <a id="streamUrl" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                Tonton Siaran Langsung
+              </a>
+              <div class="dresscode-box">
+                <span class="dresscode-label">DRESS CODE</span>
+                <p id="streamDressCode"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. COUNTDOWN & HORIZONTAL PHOTO STRIP -->
+        <section class="section-countdown" id="sec-countdown">
+          <div class="container">
+            <header class="section-head light reveal">
+              <span class="section-kicker">MENUJU HARI BAHAGIA</span>
+              <h2 class="section-title" id="countdownDateLabel"></h2>
+            </header>
+
+            <div class="countdown-grid reveal" id="countdownGrid" aria-live="polite">
+              <div class="cd-box"><strong id="cdDays">00</strong><span>Hari</span></div>
+              <div class="cd-box"><strong id="cdHours">00</strong><span>Jam</span></div>
+              <div class="cd-box"><strong id="cdMinutes">00</strong><span>Menit</span></div>
+              <div class="cd-box"><strong id="cdSeconds">00</strong><span>Detik</span></div>
+            </div>
+
+            <div class="photo-strip-wrap reveal">
+              <div class="photo-strip" id="photoStrip" aria-label="Cuplikan Foto Mempelai"></div>
+            </div>
+          </div>
+
+          <svg class="wave-bottom" viewBox="0 0 480 44" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,44 L0,18 Q240,-14 480,18 L480,44 Z" fill="var(--bg-alabaster)" />
+          </svg>
+        </section>
+
+        <!-- 6. EDITORIAL PHOTO GALLERY -->
+        <section class="section-gallery" id="sec-gallery">
+          <div class="container">
+            <header class="section-head reveal">
+              <svg class="kamboja-mark gold small" viewBox="0 0 80 80" aria-hidden="true"><use href="#icon-kamboja" /></svg>
+              <span class="section-kicker">GALERI MOMEN</span>
+              <h2 class="section-title">Potret Bahagia</h2>
+              <svg class="ornament-line" viewBox="0 0 220 32" aria-hidden="true"><use href="#ornament-divider" /></svg>
+            </header>
+
+            <div class="gallery-grid" id="galleryGrid"></div>
+          </div>
+        </section>
+
+        <!-- 7. AMPLOP DIGITAL / TANDA KASIH -->
+        <section class="section-gift" id="sec-gift">
+          <svg class="section-ukiran-corner gold tl" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+          <svg class="section-ukiran-corner gold tr" viewBox="0 0 140 140" aria-hidden="true"><use href="#ornament-corner" /></svg>
+          <div class="container">
+            <div class="gift-card-shell reveal">
+              <svg class="kori-crest small" viewBox="0 0 280 74" aria-hidden="true"><use href="#ukiran-kori-crest" /></svg>
+              <span class="section-kicker">TANDA KASIH</span>
+              <h2 class="section-title">Amplop Digital</h2>
+              <p class="section-desc">
+                Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun apabila
+                memberi merupakan ungkapan tanda kasih, Anda dapat menyampaikannya secara cashless.
+              </p>
+
+              <button type="button" class="btn-primary" id="btnToggleGift" aria-expanded="false" aria-controls="giftDrawer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="8" width="18" height="4" rx="1" />
+                  <path d="M12 8v13" />
+                  <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" />
+                  <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" />
+                </svg>
+                <span>Kirim Hadiah</span>
+              </button>
+
+              <div class="gift-drawer" id="giftDrawer" hidden>
+                <div class="bank-cards" id="bankCards"></div>
+                <div class="gift-address-card" id="giftAddressCard"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. RSVP & KIRIM UCAPAN -->
+        <section class="section-rsvp" id="sec-rsvp">
+          <div class="container">
+            <header class="section-head reveal">
+              <span class="section-kicker">KONFIRMASI &amp; DOA RESTU</span>
+              <h2 class="section-title">Kirim Ucapan</h2>
+            </header>
+
+            <!-- Live Attendance Summary -->
+            <div class="rsvp-stats reveal">
+              <div class="stat-pill">
+                <strong id="statAttending">0</strong>
+                <span>Hadir</span>
+              </div>
+              <div class="stat-pill">
+                <strong id="statAbsent">0</strong>
+                <span>Berhalangan</span>
+              </div>
+              <div class="stat-pill">
+                <strong id="statTotal">0</strong>
+                <span>Ucapan</span>
+              </div>
+            </div>
+
+            <!-- Form -->
+            <form class="rsvp-form reveal" id="rsvpForm" novalidate>
+              <div class="field-group">
+                <label for="inputName">Nama Lengkap <span class="req">*</span></label>
+                <input type="text" id="inputName" name="name" autocomplete="name" placeholder="Contoh: Made Adi Pratama" maxlength="80" required />
+              </div>
+
+              <div class="field-group">
+                <span class="field-label">Konfirmasi Kehadiran <span class="req">*</span></span>
+                <div class="radio-row">
+                  <label class="radio-card">
+                    <input type="radio" name="attendance" value="hadir" checked />
+                    <span>Saya akan hadir</span>
+                  </label>
+                  <label class="radio-card">
+                    <input type="radio" name="attendance" value="tidak_hadir" />
+                    <span>Maaf belum bisa hadir</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field-group" id="guestCountGroup">
+                <label for="inputGuests">Jumlah Tamu</label>
+                <select id="inputGuests" name="guests">
+                  <option value="1">1 Orang</option>
+                  <option value="2" selected>2 Orang</option>
+                  <option value="3">3 Orang</option>
+                  <option value="4">4 Orang</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="inputMessage">Ucapan &amp; Doa <span class="req">*</span></label>
+                <textarea id="inputMessage" name="message" rows="3" placeholder="Tuliskan doa restu untuk kedua mempelai..." maxlength="500" required></textarea>
+              </div>
+
+              <p class="form-error" id="formError" role="alert" hidden></p>
+
+              <button type="submit" class="btn-dark" id="btnSubmitWish">
+                <span>Kirim Ucapan</span>
+              </button>
+            </form>
+
+            <!-- Guestbook List -->
+            <div class="guestbook-wrap reveal">
+              <div class="guestbook-toolbar">
+                <span class="guestbook-count" id="guestbookCount">0 Ucapan</span>
+                <select id="sortWishes" class="sort-select" aria-label="Urutkan ucapan">
+                  <option value="newest">Terbaru</option>
+                  <option value="oldest">Terlama</option>
+                </select>
+              </div>
+              <div class="wishes-list" id="wishesList"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. CLOSING & FOOTER -->
+        <footer class="section-closing" id="sec-closing">
+          <div class="closing-media">
+            <img id="closingImg" src="" alt="Foto Penutup Mempelai" loading="lazy" />
+          </div>
+          <div class="closing-gradient"></div>
+
+          <div class="closing-body reveal">
+            <p class="closing-note" id="footerNote"></p>
+            <h2 class="closing-names" id="closingNames"></h2>
+            <p class="closing-families">Beserta Keluarga Besar</p>
+
+            <svg class="ornament-line light" viewBox="0 0 220 32" aria-hidden="true"><use href="#ornament-divider" /></svg>
+
+            <div class="footer-tools">
+              <button type="button" class="btn-ghost-sm" id="btnOpenShareModal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                </svg>
+                <span>Buat Link Tamu</span>
+              </button>
+            </div>
+            <p class="footer-credit">Pawiwahan Digital · <span id="footerBrand"></span></p>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <!-- FLOATING QUICK NAV & AUDIO CONTROL -->
+  <nav class="floating-nav" id="floatingNav" aria-label="Navigasi Cepat" hidden>
+    <a href="#sec-couple" title="Mempelai" aria-label="Mempelai">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+    </a>
+    <a href="#sec-events" title="Acara" aria-label="Jadwal Acara">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18" /></svg>
+    </a>
+    <a href="#sec-gallery" title="Galeri" aria-label="Galeri Foto">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></svg>
+    </a>
+    <a href="#sec-gift" title="Hadiah" aria-label="Amplop Digital">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" /></svg>
+    </a>
+    <a href="#sec-rsvp" title="Ucapan" aria-label="Kirim Ucapan">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
+    </a>
+  </nav>
+
+  <button type="button" class="audio-fab" id="audioFab" aria-label="Putar atau hentikan musik latar" aria-pressed="false" hidden>
+    <svg class="icon-sound-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+    </svg>
+    <svg class="icon-sound-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" hidden>
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+      <line x1="22" y1="9" x2="16" y2="15" />
+      <line x1="16" y1="9" x2="22" y2="15" />
+    </svg>
+  </button>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau Foto" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Tutup">&times;</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Foto sebelumnya">&#8249;</button>
+    <figure class="lb-figure">
+      <img id="lbImage" src="" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Foto berikutnya">&#8250;</button>
+  </div>
+
+  <!-- GUEST LINK GENERATOR MODAL -->
+  <div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="shareModalTitle">Generator Link Tamu</h3>
+        <button type="button" class="modal-close" id="closeShareModal" aria-label="Tutup">&times;</button>
+      </div>
+      <p class="modal-desc">Masukkan nama tamu untuk membuat link undangan personal siap kirim via WhatsApp.</p>
+      <div class="field-group">
+        <label for="shareGuestInput">Nama Tamu</label>
+        <input type="text" id="shareGuestInput" autocomplete="off" placeholder="Contoh: Bli Putu & Keluarga" />
+      </div>
+      <div class="share-preview-box">
+        <code id="shareUrlPreview"></code>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary" id="btnCopyGuestLink">Salin Link</button>
+        <button type="button" class="btn-dark" id="btnCopyWaText">Salin Pesan WA</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="themes.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

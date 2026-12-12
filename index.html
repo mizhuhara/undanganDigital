@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santi Digital — Katalog Undangan Pawiwahan Bali</title>
+  <meta name="description" content="Pilih 4 tipe undangan digital Pawiwahan adat Bali dengan harga transparan dan demo interaktif langsung." />
+  <meta name="theme-color" content="#F6F0E6" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="catalog.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">ᬒᬁ</span>
+        <div>
+          <strong id="studioName">Santi Digital</strong>
+          <span id="studioTagline">Undangan Pawiwahan Bali</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi Utama">
+        <a href="#katalog">4 Tipe Tema</a>
+        <a href="#perbandingan">Perbandingan</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+      </nav>
+
+      <button type="button" class="btn-header-cta" id="btnHeaderOrder">Pesan Sekarang</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- EDITORIAL HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="kicker">KOLEKSI PAWIWAHAN ADAT BALI</span>
+          <h1>Empat Karakter Undangan Digital, Satu Kualitas Karya.</h1>
+          <p class="hero-lead">
+            Jelajahi langsung demo interaktif dari 4 tipe undangan adat Bali — mulai dari gaya
+            minimalis yang hemat hingga edisi royal bernuansa <em>Payas Agung</em> — lalu pilih
+            paket yang paling sesuai dengan hari bahagia Anda.
+          </p>
+          <div class="hero-actions">
+            <a href="#katalog" class="btn-solid">Lihat 4 Pilihan Tema</a>
+            <a href="undangan.html?theme=utama&preview=1&to=Tamu%20Spesial" class="btn-outline">
+              Coba Demo Interaktif
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>4</strong> Tipe Desain Berbeda</span>
+            <span><strong>Rp 69rb – 269rb</strong> Harga Pasaran Bali</span>
+            <span><strong>Siap Pakai</strong> Mobile &amp; Desktop</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card-stack">
+            <figure class="stack-back">
+              <img src="assets/images/closing.jpg" alt="" />
+              <span>Agung Maharaja · Rp 269rb</span>
+            </figure>
+            <figure class="stack-front">
+              <img src="assets/images/left-hero.jpg" alt="" />
+              <span>Utama Sanctuary · Rp 189rb</span>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-PACKAGE CATALOG GRID -->
+    <section class="section-catalog" id="katalog">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="kicker">PILIHAN PAKET &amp; HARGA</span>
+          <h2>Pilih Tipe Undangan Anda</h2>
+          <p>
+            Klik <strong>Lihat Demo</strong> untuk mencoba langsung tampilan &amp; fitur tiap tipe,
+            atau klik <strong>Pilih Paket</strong> untuk langsung memesan.
+          </p>
+        </header>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- FEATURE COMPARISON TABLE -->
+    <section class="section-compare" id="perbandingan">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="kicker">TRANSPARANSI FITUR</span>
+          <h2>Perbandingan Lengkap 4 Tipe</h2>
+        </header>
+
+        <div class="table-scroll">
+          <table class="compare-table" id="compareTable">
+            <thead>
+              <tr>
+                <th>Fitur Undangan</th>
+                <th>Sari Ubud<small>Rp 69.000</small></th>
+                <th>Madya Terracotta<small>Rp 129.000</small></th>
+                <th class="col-featured">Utama Sanctuary<small>Rp 189.000</small></th>
+                <th>Agung Maharaja<small>Rp 269.000</small></th>
+              </tr>
+            </thead>
+            <tbody id="compareBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO ORDER -->
+    <section class="section-steps" id="cara-pesan">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="kicker">ALUR PEMESANAN</span>
+          <h2>Tiga Langkah Mudah</h2>
+        </header>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Coba Demo &amp; Pilih Tipe</h3>
+            <p>Buka demo langsung dari ke-4 tipe undangan di atas untuk melihat gaya warna, ukiran Bali, dan fitur yang Anda inginkan.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Kirim Data Mempelai</h3>
+            <p>Klik <em>Pilih Paket</em>, isi nama mempelai dan tanggal acara, lalu kirimkan detail foto serta lokasi melalui WhatsApp.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Undangan Siap Disebar</h3>
+            <p>Undangan digital aktif dalam 1×24 jam lengkap dengan link personal untuk setiap tamu undangan Anda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong id="footerStudio">Santi Digital</strong> · Undangan Digital Pawiwahan Adat Bali</p>
+      <p class="footer-sub">Seluruh demo dapat dicoba langsung tanpa login.</p>
+    </div>
+  </footer>
+
+  <!-- ORDER / PACKAGE SELECTION MODAL -->
+  <div class="modal-backdrop" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="modal-kicker">FORMULIR PEMESANAN</span>
+          <h3 id="orderModalTitle">Pilih Paket Undangan</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeOrderModal" aria-label="Tutup">&times;</button>
+      </div>
+
+      <form id="orderForm" novalidate>
+        <div class="field">
+          <label for="orderTheme">Tipe Undangan</label>
+          <select id="orderTheme" name="theme"></select>
+        </div>
+
+        <div class="order-price-box">
+          <span>Total Harga Paket</span>
+          <strong id="orderPriceDisplay">Rp 189.000</strong>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="orderGroom">Nama Mempelai Pria <span class="req">*</span></label>
+            <input type="text" id="orderGroom" autocomplete="off" placeholder="Contoh: Raka" required />
+          </div>
+          <div class="field">
+            <label for="orderBride">Nama Mempelai Wanita <span class="req">*</span></label>
+            <input type="text" id="orderBride" autocomplete="off" placeholder="Contoh: Savitri" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="orderDate">Tanggal Acara <span class="req">*</span></label>
+          <input type="date" id="orderDate" required />
+        </div>
+
+        <div class="field">
+          <label for="orderNote">Catatan Tambahan (Opsional)</label>
+          <textarea id="orderNote" rows="2" placeholder="Misal: ingin musik gamelan rindik, tambah alamat kirim kado..."></textarea>
+        </div>
+
+        <p class="form-error" id="orderError" role="alert" hidden></p>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn-solid full">Pesan via WhatsApp</button>
+          <button type="button" class="btn-outline full" id="btnCopyOrder">Salin Ringkasan Pesanan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="themes.js"></script>
+  <script src="catalog.js"></script>
+</body>
+</html>
